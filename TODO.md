@@ -152,3 +152,4 @@ to date at the end of every milestone.
   one wins; a session restart keeps the lanes, the pace and the Offs.
 - **Manifest**: categories `climate`, `lighting`; no `keywords` / `countries`
   yet (they need `gladys_version` >= 5.3.0).
+- 2026-12-08 — Logo: none; modernforms.com, waclighting.com and wacgroup.com all answer 403 (bot protection, not bypassed), so no logo, rule or holder could be read; notice says 'their respective owner'.

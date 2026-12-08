@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Docs: trademark notice for Modern Forms (no logo: the manufacturer sites cannot be read)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security

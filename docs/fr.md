@@ -119,3 +119,5 @@ Les informations du ventilateur contiennent aussi l’e-mail du compte de
 l’application : il n’est jamais utilisé, journalisé ni gardé. /data ne garde
 que les adresses, les identifiants des ventilateurs, les heures des lectures,
 les pauses et les arrêts à envoyer.
+
+Modern Forms et son logo sont des marques de leur titulaire.

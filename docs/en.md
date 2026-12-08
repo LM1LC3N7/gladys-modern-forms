@@ -102,3 +102,5 @@ fan is then read again 5 s and 20 s later.
 The information the fan gives also holds the e-mail of the app account: it is
 never used, logged nor kept. /data keeps only the addresses, the ids of the
 fans, the times of the reads, the pauses and the Offs to send.
+
+Modern Forms and its logo are trademarks of their respective owner.

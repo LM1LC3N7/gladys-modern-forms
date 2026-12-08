@@ -31,3 +31,5 @@ node scripts/cover.mjs cover.png   # the store cover
 See `CLAUDE.md` (architecture, rules) and `TODO.md` (status, decisions).
 Licensed under the Apache License 2.0; ported logic credited in
 `THIRD_PARTY_NOTICES.md`.
+
+Modern Forms and its logo are trademarks of their respective owner.
